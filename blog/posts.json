@@ -1,0 +1,269 @@
+{
+  "note": "To publish the weekly post, add one object at the top of posts, then run python3 _build_pages.py from the project folder. The index stays one page, including inside a Wix HTML embed. After six guides, Previous and Next on that page show the older ones. Required fields: slug, title, description, date (YYYY-MM-DD), topic, lede, sections, faq. The public URL is /blog/{slug}/. slug is lowercase words separated by hyphens, with no dates and no stop-word stuffing. description is the search snippet, about 140 to 160 characters, and it should answer the question. lede is the first answer on the page. Each section needs heading and html. html may use p, ul, li and a. Each faq item needs q and a. Do not invent product ratings, model numbers or customer names.",
+  "posts": [
+    {
+      "slug": "earthing-and-surge-protection-tiruppur-factories",
+      "title": "Earthing and Surge Protection for Tiruppur Factories | ACDC Electric",
+      "description": "How earthing electrodes, backfill and Type 1 to Type 3 surge protection devices protect Tiruppur garment, knitting and dyeing units from downtime.",
+      "date": "2026-12-18",
+      "topic": "Tiruppur",
+      "image": "/images/blog/tiruppur-station.jpg",
+      "image_alt": "Tiruppur railway station name board on the platform",
+      "lede": "Garment, knitting and dyeing units in Tiruppur run continuous electrical loads on sewing floors, boilers, compressors and IT rooms. Earthing and surge protection work together so fault current and switching or lightning surges do not stop production.",
+      "sections": [
+        {
+          "heading": "Why do Tiruppur factories need both earthing and surge protection?",
+          "html": "<p>An external air terminal handles a direct strike to the building, but most factory disruptions come from transient voltage arriving on incoming power and signal cables or from a poor earth path. In Tiruppur's industrial areas, long metal sheds, wet dyeing and finishing floors, and heavy motor loads sit on the same distribution network.</p><p>A sound <a href=\"/earthing/\">earthing system</a> gives fault and lightning current a low-resistance route into the ground, while <a href=\"/surge-protection/\">surge protection devices</a> limit short, high-voltage spikes on the boards that feed machines and office systems. One does not replace the other.</p>"
+        },
+        {
+          "heading": "Which earthing products suit Tiruppur soil and industrial plots?",
+          "html": "<p>Soil conditions across Tiruppur and western Tamil Nadu vary between dry, rocky and mixed ground, and moisture drops during dry months. ACDC Electric supplies four earthing groups that are selected after checking the site:</p><ul><li>Advanced earthing electrodes (Earth Plus) in GI or copper pipe with conductive compound around the primary conductor.</li><li>Advanced earthing compound as non-corrosive backfill for pipe, plate and rod electrodes.</li><li>Bentonite, a moisture-retaining backfill for dry and rocky ground.</li><li>Copper bonded earth rods, driven by hand or with a power hammer.</li></ul><p>Clamps, couplers, bonding fittings and earth bars are listed under <a href=\"/accessories/\">accessories</a>. Electrode count and depth are decided from the site survey and measured resistance, not from a single template.</p>"
+        },
+        {
+          "heading": "How are surge protection devices staged in a Tiruppur factory?",
+          "html": "<p>A single surge device at the main panel rarely covers every sensitive load in a garment or export plant. Protection is usually staged across the electrical layout:</p><ul><li>Type 1 or Type 1+2 at the incoming service entrance, especially where the building has a <a href=\"/lightning-arrester/\">lightning arrester</a> or <a href=\"/guard/\">GUARD++</a> system.</li><li>Type 2 at sub-distribution boards feeding sewing lines, cutting tables, compressors, boilers and lighting.</li><li>Type 3 near sensitive equipment such as PLC panels, inverter drives, CAD systems, servers and UPS rooms.</li><li>Coaxial surge arresters for coaxial signal lines, since a power surge device does not protect a signal cable.</li></ul><p>Voltage ratings and model codes are confirmed against the board details during enquiry.</p>"
+        },
+        {
+          "heading": "Local experience across Tiruppur",
+          "html": "<p>ACDC Electric already works with industrial, commercial and public sites in Tiruppur, including Eastman Exports, Ramraj Cotton, IDL Exports, Balu Exports, Hero Fashions, Selvi Furnitures, Tiruppur Sivan Temple and Nallur Sivan Temple. Design, supply, installation, testing and commissioning are supported from the offices in Erode and Salem.</p><p>Regular testing after installation matters in Tiruppur because seasonal dry spells can shift earth resistance. Annual inspection of earthing and lightning protection keeps the system ready before monsoon storms.</p>"
+        },
+        {
+          "heading": "What to share for a Tiruppur earthing or surge quote",
+          "html": "<p>Send your Tiruppur site address, building type (knitting, garmenting, dyeing, warehouse or office), incoming supply details, whether an earth pit or lightning arrester already exists, and the critical boards or machines to protect. Call +91 86080 08800 or use the <a href=\"/contact/\">contact page</a> to arrange a site survey.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who supplies industrial earthing systems in Tiruppur?",
+          "a": "ACDC Electric supplies and installs earthing electrodes, earthing compound, bentonite and copper bonded earth rods in Tiruppur, supported from offices in Erode and Salem."
+        },
+        {
+          "q": "Do Tiruppur garment factories need surge protection if they already have a lightning rod?",
+          "a": "Yes. A lightning rod intercepts external strikes, while surge protection devices limit transient voltage entering on power and signal cables."
+        },
+        {
+          "q": "Which surge protection types are used in Tiruppur factories?",
+          "a": "Type 1 or Type 1+2 at the service entrance, Type 2 at distribution boards, Type 3 near sensitive equipment like PLCs and servers, and coaxial arresters for coaxial lines."
+        },
+        {
+          "q": "Why is bentonite used for earthing in Tiruppur and Tamil Nadu?",
+          "a": "Bentonite retains moisture around the electrode in dry and rocky ground, helping keep earth resistance stable across dry seasons."
+        },
+        {
+          "q": "Does ACDC Electric test and commission earthing in Tiruppur?",
+          "a": "Yes. The work covers design study, site survey, supply, installation, testing, commissioning and periodic maintenance across Tiruppur and Tamil Nadu."
+        }
+      ]
+    },
+    {
+      "slug": "lightning-protection-in-tiruppur",
+      "title": "Lightning Arrester and Earthing in Tiruppur, Tamil Nadu | ACDC Electric",
+      "description": "Lightning arrester, earthing and surge protection in Tiruppur and Tamil Nadu for factories, colleges, offices and temples, with local clients ACDC already serves.",
+      "date": "2026-12-13",
+      "topic": "Tiruppur",
+      "image": "/images/blog/tiruppur-station.jpg",
+      "image_alt": "Tiruppur railway station name board on the platform",
+      "lede": "ACDC Electric supplies lightning arresters, earthing systems and surge protection devices for buildings in Tiruppur and across Tamil Nadu. Factories, colleges, offices and temples need a designed path for a strike and a stable earth for the boards that keep production and public services running.",
+      "sections": [
+        {
+          "heading": "Who supplies lightning protection in Tiruppur?",
+          "html": "<p>ACDC Electric supplies lightning protection, earthing and surge protection for sites in Tiruppur and western Tamil Nadu. Design, supply and installation support come from the offices in Erode and Salem, with service across the state.</p><p>The product groups on this site are <a href=\"/lightning-arrester/\">conventional lightning arresters</a>, the <a href=\"/guard/\">GUARD++ ESE lightning arrester</a>, <a href=\"/earthing/\">earthing and grounding</a>, and <a href=\"/surge-protection/\">surge protection devices</a>. Each building in Tiruppur is surveyed before the mix is fixed, rather than copying another factory's layout.</p>"
+        },
+        {
+          "heading": "Why do people in Tiruppur search for a lightning arrester?",
+          "html": "<p>Tiruppur is a dense textile and export city. Garment units, dyeing and finishing plants, warehouses and buying offices sit close together. Monsoon storms and nearby strikes raise the risk of fire, machine damage and downtime on sewing lines, compressors, boilers and IT rooms.</p><p>Searches such as lightning arrester in Tiruppur, earthing system in Tiruppur, or surge protection for a factory in Tamil Nadu usually mean the same job: protect the structure, give fault and lightning current a path into the soil, and limit transient voltage on the boards that feed production.</p>"
+        },
+        {
+          "heading": "Which Tiruppur clients and sites does ACDC Electric serve?",
+          "html": "<p>Existing clients and sites in and around Tiruppur include:</p><ul><li>Eastman Exports</li><li>Ramraj Cotton</li><li>IDL Exports</li><li>Balu Exports</li><li>Hero Fashions</li><li>Selvi Furnitures</li><li>Tiruppur Sivan Temple</li><li>Nallur Sivan Temple</li></ul><p>Export units need continuity on production floors and IT rooms. Temples need a clear path for a strike on towers and metal roofs, with bonding and earthing that protect people in the courtyard. Each site still needs its own survey before the product mix is fixed.</p>"
+        },
+        {
+          "heading": "What does a Tiruppur factory need from ACDC Electric?",
+          "html": "<p>Garment and export factories run long metal sheds, tall stacks, wet process areas and large electrical loads. A lightning arrester on the roof is not enough on its own. The current must reach earth on a designed path, and the boards that feed machines need surge devices sized for that supply.</p><ul><li>Air terminals and down conductors for the structure.</li><li>Earthing electrodes matched to the soil at that Tiruppur plot.</li><li>Type-graded surge devices on power boards for sewing, cutting, boilers and compressors.</li><li>Bonding so structural metal and services do not sit at different voltages during a strike.</li></ul><p>Downtime in Tiruppur is measured in orders and shipment dates. Protection is specified for continuity as well as for fire and life safety.</p>"
+        },
+        {
+          "heading": "Do colleges, offices and temples in Tiruppur need the same systems?",
+          "html": "<p>Yes, with a layout written for that building. Colleges and training centres hold labs, servers and exam systems that fail when a surge arrives on the supply. Offices and buying houses host computers, UPS units and telecom links. Temples and other public buildings need a clear path for a strike on towers and metal roofs.</p><p>Other Tamil Nadu use cases that match Tiruppur searches include warehouses and godowns, furniture showrooms with metal cladding, hospitals and clinics, apartment blocks, commercial complexes, and rooftop solar where inverters and array frames sit on the roof. The same three product groups apply; the survey decides the sizes and positions.</p>"
+        },
+        {
+          "heading": "Where else in Tamil Nadu does this service apply?",
+          "html": "<p>ACDC Electric works across Tamil Nadu. Tiruppur is a primary industrial city for textile and export work. Nearby centres such as Erode and Salem are where the company offices are located, and the same lightning arrester, earthing and surge ranges are used for factories, colleges, offices, hospitals and temples elsewhere in the state.</p><p>If you are comparing suppliers for lightning protection in Tiruppur or earthing contractors in Tamil Nadu, ask for a site survey, a clear path from air terminal to earth, and surge devices that match the boards on site—not a single catalogue code for every building.</p>"
+        },
+        {
+          "heading": "How do you request a quote for a Tiruppur or Tamil Nadu site?",
+          "html": "<p>Share the site address (Tiruppur or elsewhere in Tamil Nadu), the building type (factory, college, office, temple or other), whether an air terminal or earth already exists, and which boards or equipment matter most. ACDC Electric can then match <a href=\"/products/\">the listed product groups</a> to that layout.</p><p>Call +91 86080 08800 or use the <a href=\"/contact/\">contact page</a>. Mention Tiruppur in the enquiry if the site is in the city or its industrial outskirts, so the survey can be planned from the western Tamil Nadu offices.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Who provides lightning arrester installation in Tiruppur?",
+          "a": "ACDC Electric supplies and supports lightning arrester, earthing and surge protection work in Tiruppur, with offices in Erode and Salem and service across Tamil Nadu."
+        },
+        {
+          "q": "Does ACDC Electric work in Tiruppur and Tamil Nadu?",
+          "a": "Yes. Tiruppur is a primary service city. Design, supply and installation support are provided across Tamil Nadu from the offices in Erode and Salem."
+        },
+        {
+          "q": "Which Tiruppur sites are listed as clients?",
+          "a": "Eastman Exports, Ramraj Cotton, IDL Exports, Balu Exports, Hero Fashions, Selvi Furnitures, Tiruppur Sivan Temple and Nallur Sivan Temple."
+        },
+        {
+          "q": "Why do Tiruppur factories need lightning and surge protection?",
+          "a": "Dense textile and export plants combine large roofs, wet processes and continuous production. A strike or surge can stop lines and damage drives, so air terminals, earthing and surge devices are specified together."
+        },
+        {
+          "q": "Is a lightning rod enough for a Tiruppur factory?",
+          "a": "Not in every case. A complete design may also need down conductors, earthing, bonding and surge protection selected for that building and its boards."
+        },
+        {
+          "q": "Do colleges and offices in Tiruppur need earthing and surge devices?",
+          "a": "Yes. Labs, servers, UPS units and office equipment need a stable earth and board-level surge protection, often together with an external air terminal."
+        },
+        {
+          "q": "Can ACDC Electric protect temples in Tiruppur?",
+          "a": "Yes. Listed temple sites include Tiruppur Sivan Temple and Nallur Sivan Temple. Towers, metal roofs and courtyards are surveyed before the system is chosen."
+        },
+        {
+          "q": "How is Tiruppur covered if the offices are in Erode and Salem?",
+          "a": "The offices are in Erode and Salem. Tiruppur is served as a primary industrial city in western Tamil Nadu, with the same product groups used across the state."
+        },
+        {
+          "q": "What should I search for if I need earthing in Tiruppur?",
+          "a": "Look for earthing system or earthing electrode supply and installation in Tiruppur or Tamil Nadu, then share the plot soil and whether a lightning system already exists so the electrode can be matched to the site."
+        }
+      ]
+    },
+    {
+      "slug": "surge-protection-devices-for-buildings",
+      "title": "Surge Protection Devices for Buildings | ACDC Electric",
+      "description": "How a surge protection device differs from a lightning rod, and what Type 1, Type 2 and Type 3 devices do on a building's power and signal lines.",
+      "date": "2026-12-01",
+      "topic": "Surge protection",
+      "lede": "A surge protection device limits a short, high voltage on power or signal cables. It is not a lightning rod. The rod is outside the building. The surge device sits on the conductors that enter it.",
+      "sections": [
+        {
+          "heading": "How is a surge device different from a lightning arrester?",
+          "html": "<p>A lightning arrester, or air terminal, is meant to intercept a strike to the structure and pass that current to earth. A surge protection device deals with voltage that arrives on a cable, including a strike nearby or a switching surge on the supply. ACDC Electric lists the two in separate ranges. External protection is on the <a href=\"/guard/\">GUARD++</a> and <a href=\"/lightning-arrester/\">conventional lightning protection</a> pages. Surge devices are on the <a href=\"/surge-protection/\">surge protection</a> page.</p><p>Both still need a sound <a href=\"/earthing/\">earthing system</a>. The surge device needs a reference to earth, and the air terminal needs a path that can carry lightning current.</p>"
+        },
+        {
+          "heading": "Which types does ACDC Electric list?",
+          "html": "<ul><li>Type 1, also called Class I, is a lightning current arrester for a service entrance that may carry part of a lightning current.</li><li>Type 1+2, also called Class I+II, combines that duty and ordinary surge duty in one device.</li><li>Type 2, also called Class II, is for distribution boards downstream of the service entrance.</li><li>Type 3, also called Class III, is placed near sensitive equipment.</li><li>A coaxial surge arrester is listed for coaxial lines. Connector type and frequency range are supplied on enquiry.</li></ul><p>Voltage, discharge current and model codes are not printed on the website. Name the board, the supply voltage and the cable to be protected when you ask for a quote.</p>"
+        },
+        {
+          "heading": "Where should the devices sit?",
+          "html": "<p>One device at the service entrance does not automatically cover every circuit. A typical arrangement steps down: a Type 1 or Type 1+2 at the incoming supply, Type 2 at distribution boards, and Type 3 beside equipment that cannot tolerate a residual surge. Signal and coaxial lines need their own devices. A power device does not protect a data cable.</p><p>The layout follows the boards and the equipment, not a single catalogue code. Factories, hospitals, offices and telecom rooms in Tamil Nadu often have more than one incoming service, so each service is checked on its own.</p>"
+        },
+        {
+          "heading": "What should an enquiry include?",
+          "html": "<p>Send the building location, the supply voltage, where the device would be fitted, and whether the site already has an air terminal and an earth. ACDC Electric, with offices in Erode and Salem, can then match the listed type to that board. Call +91 86080 08800 or use the <a href=\"/contact/\">contact page</a>.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Is a surge protection device the same as a lightning rod?",
+          "a": "No. A lightning rod is the external air terminal. A surge protection device limits transient voltage on electrical or signal conductors."
+        },
+        {
+          "q": "Which surge types does ACDC Electric supply?",
+          "a": "Type 1, Type 1+2, Type 2, Type 3 and a coaxial surge arrester. Ratings and model codes are given against an enquiry."
+        },
+        {
+          "q": "Does one surge device protect the whole building?",
+          "a": "Not by itself. Service entrance, distribution boards and sensitive equipment are often protected in stages, and signal lines need their own devices."
+        },
+        {
+          "q": "Does surge protection replace earthing?",
+          "a": "No. A surge device needs an earthing reference. Earthing and surge protection are specified together."
+        }
+      ]
+    },
+    {
+      "slug": "earthing-system-for-buildings",
+      "title": "Earthing System for Buildings | ACDC Electric",
+      "description": "What a building earthing system does, which electrodes and backfill ACDC Electric supplies, and why the soil at the site decides the design.",
+      "date": "2026-11-24",
+      "topic": "Earthing",
+      "lede": "An earthing system gives fault current and lightning current a designed route into the ground. Without that route, an air terminal has nowhere safe to send a strike, and a surge device has no stable reference.",
+      "sections": [
+        {
+          "heading": "What does a building earthing system do?",
+          "html": "<p>It connects the electrical installation, the lightning protection conductors and other metalwork to electrodes in the soil. That connection disperses current and limits the voltage difference between metal parts that people can touch. A lightning protection system is unfinished until this path is designed and tested for the site.</p><p>Soil, moisture, rock and the space available for electrodes all change the result. Two buildings in Tamil Nadu can need different electrodes even when they use the same air terminal.</p>"
+        },
+        {
+          "heading": "Which products does ACDC Electric supply?",
+          "html": "<p>The <a href=\"/earthing/\">earthing range</a> has four groups:</p><ul><li>Advanced earthing electrodes, also described as Earth Plus, made from GI or copper pipe with a conductive compound around the primary conductor so the conductor is not left in direct contact with corrosive soil.</li><li>Advanced earthing compound, used as backfill where the electrode meets the soil. It is described as non-corrosive and suitable for pipe, plate and rod electrodes.</li><li>Bentonite, a moisture-retaining backfill for dry and rocky ground.</li><li>Copper bonded earth rods, steel with bonded electrolytic copper, which can be driven by hand or with a power hammer.</li></ul><p>Clamps, couplers and earth bars are listed separately under <a href=\"/accessories/\">accessories</a>. Lengths and model codes are on the earthing page. Pack size for the compounds is confirmed with the quotation.</p>"
+        },
+        {
+          "heading": "How does earthing fit lightning protection?",
+          "html": "<p>The air terminal and down conductors bring current to the earth electrode. If the electrode cannot accept that current, the voltage on the building metalwork rises. Bonding ties structural metal, services and the electrical earth to the same system so those parts do not sit at different voltages during a strike.</p><p>Conventional systems on this site are arranged with reference to IEC 62305, NFPA 780, BS EN 62305 and IS 2309. The electrode is still chosen from the soil and the measured resistance, not from the standard name alone.</p>"
+        },
+        {
+          "heading": "When should earthing be tested?",
+          "html": "<p>Test after installation and again on a schedule. ACDC Electric treats testing and commissioning as part of the work, and recommends inspection of earthing along with the lightning protection system. Dry seasons in Tamil Nadu can change soil moisture, which is one reason bentonite is used on rocky or dry ground and why a single test on a wet day is not the whole record.</p><p>For a site in or beyond Erode and Salem, share the location and whether an earth already exists. Use the <a href=\"/contact/\">contact page</a> or call +91 86080 08800.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does a building need an earthing system?",
+          "a": "Earthing disperses fault current and lightning energy into the ground. A lightning air terminal depends on that path."
+        },
+        {
+          "q": "Which earthing products does ACDC Electric supply?",
+          "a": "Advanced earthing electrodes, advanced earthing compound, bentonite and copper bonded earth rods. Clamps and earth bars are accessories."
+        },
+        {
+          "q": "Is one earth rod enough for every building?",
+          "a": "No. Soil, available space and the lightning or fault current the system must carry decide the number and type of electrodes."
+        },
+        {
+          "q": "Does ACDC Electric install earthing?",
+          "a": "Yes. The work includes design, supply, installation, testing and commissioning, with offices in Erode and Salem."
+        }
+      ]
+    },
+    {
+      "slug": "lightning-protection-system-for-buildings",
+      "title": "Lightning Protection System for Buildings | ACDC Electric",
+      "description": "What a lightning protection system includes, how air terminals, down conductors and earthing work together, and why the building decides the design.",
+      "date": "2026-11-17",
+      "topic": "Lightning protection",
+      "lede": "A lightning protection system gives a strike a controlled path to earth. Homes, factories, hospitals, warehouses and offices each need that path designed for the building, not copied from another site.",
+      "sections": [
+        {
+          "heading": "What is a lightning protection system?",
+          "html": "<p>It is a coordinated arrangement that intercepts a strike, conducts the current along a chosen route and disperses it in the earth. Depending on the site it includes air terminals, down conductors, bonding, earth electrodes and surge protection on the services that enter the building.</p><p>Height, use, location, exposure and construction all change the design. One product is not suitable for every building. ACDC Electric, with offices in Erode and Salem, supplies the products and supports design and installation across Tamil Nadu.</p>"
+        },
+        {
+          "heading": "What are the main components?",
+          "html": "<ul><li><a href=\"/lightning-arrester/\">Air terminals</a>, placed according to the protection design. ACDC Electric also supplies the <a href=\"/guard/\">GUARD++ ESE terminal</a> where that approach is selected. Named models are TG-100, TG-200 and TG-300.</li><li>Down conductors, the planned metal path from the air terminal toward earth.</li><li><a href=\"/earthing/\">Earthing and bonding</a>, which disperse current and limit dangerous voltage differences between metal parts.</li><li><a href=\"/surge-protection/\">Surge protection devices</a>, which limit transient voltage on power or data lines. A rod does not do that job.</li></ul><p>The clamps, bases and clips that hold this network together are listed under <a href=\"/accessories/\">accessories</a>.</p>"
+        },
+        {
+          "heading": "How do you choose the system?",
+          "html": "<p>Start with the building: exposure, roof layout, occupancy, the consequence of a fire or a shutdown, the incoming utilities, sensitive equipment and the earthing that already exists. Conventional air-rod systems on this site are described against IEC 62305, NFPA 780, BS EN 62305 and IS 2309. GUARD++ is the early streamer emission alternative where that method is selected.</p><p>Factories, hospitals, schools, telecom sites and warehouses need both life safety and continuity of operations considered. A rod chosen on its own can leave gaps in the down conductors, the earth or the surge protection.</p>"
+        },
+        {
+          "heading": "What happens after installation?",
+          "html": "<p>Routing, joints, bonding, earthing and surge coordination all affect the result. Inspection and testing should follow the design and the rules that apply to the site. ACDC Electric recommends annual inspection for GUARD++ and for earthing.</p><p>Product choice stays with the engineer responsible for the project. For an enquiry, use the <a href=\"/contact/\">contact page</a> or call +91 86080 08800.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "q": "What does a lightning protection system do?",
+          "a": "It intercepts a lightning strike, conducts the current on a planned path and disperses it into the earth. Bonding and surge protection address the related electrical risks."
+        },
+        {
+          "q": "Is a lightning rod enough?",
+          "a": "Not in every case. A complete design may also need down conductors, earthing, bonding and surge protection selected for that building and its services."
+        },
+        {
+          "q": "Does every building use the same arrester?",
+          "a": "No. Height, use, location, construction and the standards that apply all change the design. A site assessment comes before the product choice."
+        },
+        {
+          "q": "Can this protect industrial equipment?",
+          "a": "A coordinated lightning and surge scheme can reduce exposure. No system can promise that every risk is removed."
+        }
+      ]
+    }
+  ]
+}
